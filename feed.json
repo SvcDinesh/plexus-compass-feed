@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-11-23T06:20:53+05:30",
+ "updated_at": "2026-11-23T14:30:20+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-11-23T06:20:53+05:30",
+   "checked_at": "2026-11-23T14:30:20+05:30",
    "count": 24
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-11-23T06:20:53+05:30",
-   "count": 10
+   "checked_at": "2026-11-23T14:30:20+05:30",
+   "count": 0
   }
  },
  "items": [
+  {
+   "id": "2478126b2a02f9b3",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "Notice for Resignation from Rounds 1 or 2 seat dated 23.11.2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261123617658977.pdf",
+   "published": "2026-11-23",
+   "first_seen": "2026-11-23T14:30:20+05:30"
+  },
   {
    "id": "2cba6c09ba27ceeb",
    "exam": "neetpg",
