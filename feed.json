@@ -1,19 +1,30 @@
 {
  "version": 1,
- "updated_at": "2026-11-23T14:30:20+05:30",
+ "updated_at": "2026-11-26T20:41:22+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-11-23T14:30:20+05:30",
-   "count": 24
+   "checked_at": "2026-11-26T20:41:22+05:30",
+   "count": 25
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-11-23T14:30:20+05:30",
-   "count": 0
+   "checked_at": "2026-11-26T20:41:22+05:30",
+   "count": 10
   }
  },
  "items": [
+  {
+   "id": "a695239f7d97760f",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "Registration for Round 3 of PG Counselling 2026 will commence today, i.e., 26.11.2026, from 06:00 PM onwards.",
+   "url": "https://mcc.nic.in/registration-for-round-3-of-pg-counselling-2026-will-commence-today-i-e-26-11-2026-from-0600-pm-onwards/",
+   "published": "2026-11-26",
+   "first_seen": "2026-11-26T20:41:22+05:30"
+  },
   {
    "id": "2478126b2a02f9b3",
    "exam": "neetpg",
