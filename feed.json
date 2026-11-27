@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-11-26T20:41:22+05:30",
+ "updated_at": "2026-11-27T13:55:23+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-11-26T20:41:22+05:30",
-   "count": 25
+   "checked_at": "2026-11-27T13:55:23+05:30",
+   "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-11-26T20:41:22+05:30",
-   "count": 10
+   "checked_at": "2026-11-27T13:55:23+05:30",
+   "count": 0
   }
  },
  "items": [
@@ -24,6 +24,16 @@
    "url": "https://mcc.nic.in/registration-for-round-3-of-pg-counselling-2026-will-commence-today-i-e-26-11-2026-from-0600-pm-onwards/",
    "published": "2026-11-26",
    "first_seen": "2026-11-26T20:41:22+05:30"
+  },
+  {
+   "id": "2d04d3a28439f22a",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "With reference to the Notice dated 23.11.2026, the resignation facility has been extended up to 07:00 PM today, i.e., 27.11.2026.",
+   "url": "https://mcc.nic.in/with-reference-to-the-notice-dated-23-11-2026-the-resignation-facility-has-been-extended-up-to-0700-pm-today-i-e-27-11-2026/",
+   "published": "2026-11-23",
+   "first_seen": "2026-11-27T13:55:23+05:30"
   },
   {
    "id": "2478126b2a02f9b3",
