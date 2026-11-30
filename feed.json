@@ -1,19 +1,63 @@
 {
  "version": 1,
- "updated_at": "2026-11-28T00:27:32+05:30",
+ "updated_at": "2026-12-01T02:57:53+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-11-28T00:27:32+05:30",
-   "count": 26
+   "checked_at": "2026-12-01T02:57:53+05:30",
+   "count": 24
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-11-28T00:27:32+05:30",
+   "checked_at": "2026-12-01T02:57:53+05:30",
    "count": 10
   }
  },
  "items": [
+  {
+   "id": "0c009a75ad9f914e",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "CHOICE FILLING OF PG ROUND 3 IS AVAILABLE NOW.",
+   "url": "https://mcc.nic.in/pg-medical-counselling/",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-01T02:57:53+05:30"
+  },
+  {
+   "id": "5b0e71c1294c0a15",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "NEWLY ADDED SEATS ROUND 3 (MD/MS/DNB) – PG COUNSELLING 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611301418751421.pdf",
+   "published": "2026-11-30",
+   "first_seen": "2026-12-01T02:57:53+05:30"
+  },
+  {
+   "id": "b2af9c5860db9129",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "CLEAR VACANCY ROUND 3 (MD/MS/DNB) – PG COUNSELLING 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261130492821281.pdf",
+   "published": "2026-11-30",
+   "first_seen": "2026-12-01T02:57:53+05:30"
+  },
+  {
+   "id": "292f6fa47cc20763",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "VIRTUAL VACANCY ROUND 3 (MD/MS/DNB) – PG COUNSELLING 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611301075748099.pdf",
+   "published": "2026-11-30",
+   "first_seen": "2026-12-01T02:57:53+05:30"
+  },
   {
    "id": "70da21eca7d0b0fc",
    "exam": "neetpg",
