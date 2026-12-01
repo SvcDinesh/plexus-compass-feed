@@ -1,19 +1,41 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T02:57:53+05:30",
+ "updated_at": "2026-12-01T16:23:20+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-01T02:57:53+05:30",
+   "checked_at": "2026-12-01T16:23:20+05:30",
    "count": 24
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-01T02:57:53+05:30",
-   "count": 10
+   "checked_at": "2026-12-01T16:23:20+05:30",
+   "count": 0
   }
  },
  "items": [
+  {
+   "id": "2ebd2dff21a445b2",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "Notice reg Schedule of Round 3 of PG Counselling 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201909147071.pdf",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-01T16:23:20+05:30"
+  },
+  {
+   "id": "6fa9f17dc75acbfd",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "NOTICE FOR ADDITION OF SEATS ROUND 3 PG 2026 01.12.2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/2026120147610432.pdf",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-01T16:23:20+05:30"
+  },
   {
    "id": "0c009a75ad9f914e",
    "exam": "neetpg",
