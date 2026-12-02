@@ -1,19 +1,74 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T16:23:20+05:30",
+ "updated_at": "2026-12-02T14:29:44+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-01T16:23:20+05:30",
-   "count": 24
+   "checked_at": "2026-12-02T14:29:44+05:30",
+   "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-01T16:23:20+05:30",
-   "count": 0
+   "checked_at": "2026-12-02T14:29:44+05:30",
+   "count": 10
   }
  },
  "items": [
+  {
+   "id": "e997c231137e56a9",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "The Registration for Round-3 of PG Counselling has been extended upto 04:00 PM of 01.12.2026 and the payment facility is available till 06:00 PM of 01.12.2026.",
+   "url": "https://mcc.nic.in/the-registration-for-round-3-of-pg-counselling-has-been-extended-upto-0400-pm-of-01-12-2026-and-the-payment-facility-is-available-till-0600-pm-of-01-12-2026/",
+   "published": "2026-12-02",
+   "first_seen": "2026-12-02T14:29:44+05:30"
+  },
+  {
+   "id": "adfed4e4dd4d58e3",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "Choice Filling of PG Round-3 is available now.",
+   "url": "https://mcc.nic.in/choice-filling-of-pg-round-3-is-available-now/",
+   "published": "2026-12-02",
+   "first_seen": "2026-12-02T14:29:44+05:30"
+  },
+  {
+   "id": "b33c704cec658d86",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "The PwD portal for NEET PG Counselling for Round 3-2026 will remain available till 06:00PM on 02.12.2026 for the Primary Assessment Board (Disability Centres) and Appellate Board.",
+   "url": "https://mcc.nic.in/the-pwd-portal-for-neet-pg-counselling-for-round-3-2026-will-remain-available-till-0600pm-on-02-12-2026-for-the-primary-assessment-board-disability-centres-and-appellate-board-3/",
+   "published": "2026-12-02",
+   "first_seen": "2026-12-02T14:29:44+05:30"
+  },
+  {
+   "id": "98e437cfcdd81332",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "NRI List of Eligible Candidates for PG 2026 Round-3",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261202818186906.pdf",
+   "published": "2026-12-02",
+   "first_seen": "2026-12-02T14:29:44+05:30"
+  },
+  {
+   "id": "7c94c04d8043ad8a",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 2",
+   "title": "Notice for Not Reported Candidates of Round-2",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201287329579.pdf",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-02T14:29:44+05:30"
+  },
   {
    "id": "2ebd2dff21a445b2",
    "exam": "neetpg",
@@ -610,17 +665,6 @@
    "title": "List Of Medical Assessment Board",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610051847554726.pdf",
    "published": "2026-10-05",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "b8aafd900eed53f6",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "round": "Round 1",
-   "title": "Notice for PwD assessment for PG Round 1 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609291035233397.pdf",
-   "published": "2026-09-29",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
