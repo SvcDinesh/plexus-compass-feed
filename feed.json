@@ -1,19 +1,30 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T13:24:10+05:30",
+ "updated_at": "2026-12-04T22:29:03+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-04T13:24:10+05:30",
+   "checked_at": "2026-12-04T22:29:03+05:30",
    "count": 24
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-04T13:24:10+05:30",
-   "count": 10
+   "checked_at": "2026-12-04T22:29:03+05:30",
+   "count": 5
   }
  },
  "items": [
+  {
+   "id": "b3550fe1ee659354",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 1",
+   "title": "Notice for Re-Opening of Resignation of Round-1 & 2, PG-2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261204391808519.pdf",
+   "published": "2026-12-04",
+   "first_seen": "2026-12-04T22:29:03+05:30"
+  },
   {
    "id": "408f439e606832fb",
    "exam": "neetpg",
@@ -716,16 +727,6 @@
    "title": "Candidate User Guide – NEET PG Counselling 2026",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610121388624358.pdf",
    "published": "2026-10-12",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "d88bf20b87b8ef3b",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "schedule",
-   "title": "AIQ AND STATE COUNSELLING SCEHDULE PG 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610081115756031.pdf",
-   "published": "2026-10-08",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
