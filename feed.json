@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-12-03T17:02:08+05:30",
+ "updated_at": "2026-12-04T13:24:10+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-03T17:02:08+05:30",
+   "checked_at": "2026-12-04T13:24:10+05:30",
    "count": 24
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-03T17:02:08+05:30",
+   "checked_at": "2026-12-04T13:24:10+05:30",
    "count": 10
   }
  },
  "items": [
+  {
+   "id": "408f439e606832fb",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "Advisory for Fake Notice regarding Percentile Reduction",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612031818184912.pdf",
+   "published": "2026-12-03",
+   "first_seen": "2026-12-04T13:24:10+05:30"
+  },
   {
    "id": "225364c384c80a45",
    "exam": "neetpg",
@@ -715,16 +725,6 @@
    "category": "schedule",
    "title": "AIQ AND STATE COUNSELLING SCEHDULE PG 2026",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610081115756031.pdf",
-   "published": "2026-10-08",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "4eb806e79d6e3c06",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "title": "PG Information Bulletin 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610082121348550.pdf",
    "published": "2026-10-08",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
