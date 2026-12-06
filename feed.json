@@ -1,19 +1,30 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T22:29:03+05:30",
+ "updated_at": "2026-12-06T18:57:24+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-04T22:29:03+05:30",
-   "count": 24
+   "checked_at": "2026-12-06T18:57:24+05:30",
+   "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-04T22:29:03+05:30",
-   "count": 5
+   "checked_at": "2026-12-06T18:57:24+05:30",
+   "count": 10
   }
  },
  "items": [
+  {
+   "id": "f1ce8700af7358a1",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "The PwD portal for NEET PG Counselling for Round 3-2026 will remain available till 06:00 PM on 08.12.2026 for the Primary Assessment Board (Disability Centres) and Appellate Board.",
+   "url": "https://mcc.nic.in/the-pwd-portal-for-neet-pg-counselling-for-round-3-2026-will-remain-available-till-0600-pm-on-08-12-2026-for-the-primary-assessment-board-disability-centres-and-appellate-board-2/",
+   "published": "2026-12-06",
+   "first_seen": "2026-12-06T18:57:24+05:30"
+  },
   {
    "id": "b3550fe1ee659354",
    "exam": "neetpg",
@@ -717,16 +728,6 @@
    "title": "Corrigendum regarding NRI documents to be submitted dated 14.10.2026",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151921258874.pdf",
    "published": "2026-10-14",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "1a334fbf2ba5ca8f",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "title": "Candidate User Guide – NEET PG Counselling 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610121388624358.pdf",
-   "published": "2026-10-12",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
