@@ -1,19 +1,31 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T08:06:41+05:30",
+ "updated_at": "2026-12-09T22:07:16+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-09T08:06:41+05:30",
+   "checked_at": "2026-12-09T22:07:16+05:30",
    "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-09T08:06:41+05:30",
-   "count": 10
+   "checked_at": "2026-12-09T22:07:16+05:30",
+   "count": 11
   }
  },
  "items": [
+  {
+   "id": "a3e4540334be1be8",
+   "exam": "inicet",
+   "source": "aiims",
+   "category": "result",
+   "title": "Result of the Mock round of online seat allocation of INICET January 2027 Session",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796820140120-311263696.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261209%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T163653Z&X-Amz-Expires=604800&X-Amz-Signature=f96407b07204f8e0189af744b60c4d603b57e8198352b2baf6229d6515e8a2e3&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "published": "2026-12-09",
+   "first_seen": "2026-12-09T22:07:16+05:30",
+   "page": "https://www.aiimsexams.ac.in/landingpage/notice",
+   "url_expires": "2026-12-16T16:36:53+00:00"
+  },
   {
    "id": "cb73465833b2e07b",
    "exam": "neetpg",
