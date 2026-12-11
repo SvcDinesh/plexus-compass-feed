@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-12-10T12:22:16+05:30",
+ "updated_at": "2026-12-11T05:37:45+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-10T12:22:16+05:30",
-   "count": 27
+   "checked_at": "2026-12-11T05:37:45+05:30",
+   "count": 25
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-10T12:22:16+05:30",
+   "checked_at": "2026-12-11T05:37:45+05:30",
    "count": 11
   }
  },
  "items": [
+  {
+   "id": "cc25004635768db8",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "title": "Choice filling is available now …",
+   "url": "https://mcc.nic.in/choice-filling-is-available-now/",
+   "published": "2026-12-11",
+   "first_seen": "2026-12-11T05:37:45+05:30"
+  },
   {
    "id": "7b76ce1525dc5168",
    "exam": "neetpg",
@@ -730,17 +740,6 @@
    "category": "seat_matrix",
    "title": "FINAL ALL INDIA QUOTA SEATS MATRIX PG 2026 COUNSELLING (MD MS)",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151676193504.pdf",
-   "published": "2026-10-15",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "591e2eedb208dc46",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "seat_matrix",
-   "round": "Round 1",
-   "title": "Verification of PG Counselling 2026 Seat Matrix and Reporting of Discrepancies Before Completion of Round 1 Choice Filling",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151265361532.pdf",
    "published": "2026-10-15",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
