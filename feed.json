@@ -1,19 +1,30 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T10:33:03+05:30",
+ "updated_at": "2026-12-15T04:03:44+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-14T10:33:03+05:30",
+   "checked_at": "2026-12-15T04:03:44+05:30",
    "count": 25
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-14T10:33:03+05:30",
-   "count": 11
+   "checked_at": "2026-12-15T04:03:44+05:30",
+   "count": 10
   }
  },
  "items": [
+  {
+   "id": "eec80781bfda2b39",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "The PwD portal for NEET PG Counselling for Round 3-2026 has been further extended till 06:00 PM on 15.12.2026 for the Primary Assessment Board (Disability Centres) and Appellate Board",
+   "url": "https://mcc.nic.in/the-pwd-portal-for-neet-pg-counselling-for-round-3-2026-has-been-further-extended-till-0600-pm-on-15-12-2026-for-the-primary-assessment-board-disability-centres-and-appellate-board/",
+   "published": "2026-12-15",
+   "first_seen": "2026-12-15T04:03:44+05:30"
+  },
   {
    "id": "cc25004635768db8",
    "exam": "neetpg",
@@ -730,16 +741,6 @@
    "category": "seat_matrix",
    "title": "FINAL DEEMED SEATS MATRIX PG COUNSELLING 2026 (MD MS)",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261015907178910.pdf",
-   "published": "2026-10-15",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "966422ca4422002f",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "seat_matrix",
-   "title": "FINAL ALL INDIA QUOTA SEATS MATRIX PG 2026 COUNSELLING (MD MS)",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151676193504.pdf",
    "published": "2026-10-15",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
