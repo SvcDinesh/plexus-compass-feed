@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-12-15T04:03:44+05:30",
+ "updated_at": "2026-12-19T11:46:18+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-15T04:03:44+05:30",
+   "checked_at": "2026-12-19T11:46:18+05:30",
    "count": 25
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-15T04:03:44+05:30",
-   "count": 10
+   "checked_at": "2026-12-19T11:46:18+05:30",
+   "count": 9
   }
  },
  "items": [
@@ -118,11 +118,11 @@
    "source": "aiims",
    "category": "schedule",
    "title": "Schedule online seat allocation INICET January 2027 session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279429551-900017826.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T050122Z&X-Amz-Expires=604800&X-Amz-Signature=57637f2345fd2ec56b3ef9400f2ef0be837b1948331067c6fc37eb69bddd8d0f&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279429551-900017826.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=470437a9765225d3d166f184ad84852536f7cdf08531c028002b5117a30f847c&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-12-03",
    "first_seen": "2026-12-03T17:02:08+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T05:01:22+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "a72e7569eb3d7d20",
@@ -130,11 +130,11 @@
    "source": "aiims",
    "category": "notice",
    "title": "Information Brochure online seat allocation INICET January 2027 session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279382624-404805177.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T050122Z&X-Amz-Expires=604800&X-Amz-Signature=faf146376c52ffcceb1994625eb543d62ad7493f89e6aa70ac9a4c38208ab141&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279382624-404805177.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=97f66cfc87d51b54b65852a4da1f08c38eb2a505d5881c2cb68bb48e8250a41f&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-12-03",
    "first_seen": "2026-12-03T17:02:08+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T05:01:22+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "5f9e5ee4d02410c8",
@@ -142,11 +142,11 @@
    "source": "aiims",
    "category": "notice",
    "title": "FAQ online seat allocation INICET January 2027 session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279355671-42308245.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T041224Z&X-Amz-Expires=604800&X-Amz-Signature=f0e61bdfccab58d8b08f4036316a7746883f0fd9a7cd9c8ca51d5edbd6ed89b8&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279355671-42308245.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=7ccb0b257b641e2d1d058fcea90fbc27ef08528af1e07e910a4d4096965f9a02&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-12-03",
    "first_seen": "2026-12-03T17:02:08+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T04:12:24+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "0e1c1aeb71d5ca7d",
@@ -154,11 +154,11 @@
    "source": "aiims",
    "category": "notice",
    "title": "How to fill online seat allocation INICET January 2027 session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279318206-765330889.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T041224Z&X-Amz-Expires=604800&X-Amz-Signature=a0789761209d758baff20ad3a142e0243420a58b2aaf4e2663a4d0628e93c910&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279318206-765330889.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=0df5519c815a894011b772eb4ec236a2a1438729e3bb243a3f37998ce4bc0e5f&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-12-03",
    "first_seen": "2026-12-03T17:02:08+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T04:12:24+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "99b75c694384a515",
@@ -166,11 +166,11 @@
    "source": "aiims",
    "category": "notice",
    "title": "Guidelines IP Roster online seat allocation INICET January 2027 session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279252383-557095068.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T041224Z&X-Amz-Expires=604800&X-Amz-Signature=ac291c880b6a5b35d841b62dd6ba5d5b7e40cc1f6ff1ed5c40772f49b050e641&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279252383-557095068.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=ad3d3f46babd5c1f2cd4cae9add54765074896a01aa2a0fa9ade4111ca22644a&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-12-03",
    "first_seen": "2026-12-03T17:02:08+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T04:12:24+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "e997c231137e56a9",
@@ -762,11 +762,11 @@
    "category": "notice",
    "round": "Open round",
    "title": "Notice Candidature Cancel for the Open Round of INI-CET July 2026 Session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1786603593338-530755775.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T041224Z&X-Amz-Expires=604800&X-Amz-Signature=14dcc9765102ac14a45cbc484f37567aca3a47c60e0bf1031a46ef7b3ce421f8&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1786603593338-530755775.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=1dabbc269c29e06a9f587986bf2a2f65af5aa5f9ef8009a1ee24fe82ea517ec2&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-08-13",
    "first_seen": "2026-11-03T01:03:48+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T04:12:24+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "87fe2b21c6a93571",
@@ -775,11 +775,11 @@
    "category": "result",
    "round": "Open round",
    "title": "Notice regarding Security Deposit for the Open Round of Online Seat Allocation of INI-CET July 2026 Session",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1786357813910-220111602.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T041224Z&X-Amz-Expires=604800&X-Amz-Signature=8f568b860e3eef49c2a1db624d584340efe2fff5881167878da5bf51efa661eb&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1786357813910-220111602.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=e2566c6f4f5aafdc0f410430c38ac5a00606bde5883fb94bd05aee83903d842b&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-08-10",
    "first_seen": "2026-11-03T01:03:48+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T04:12:24+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "d78ceb000feb989c",
@@ -788,11 +788,11 @@
    "category": "notice",
    "round": "Open round",
    "title": "Information brochure for open round of online seat allocation INICET July 2026 session.",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1785149587532-851666082.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261214%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T041224Z&X-Amz-Expires=604800&X-Amz-Signature=a1cce95459edfbf00603f55ed4f9416deb51acc39a4133c2a81fb54ce0748a28&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1785149587532-851666082.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T053844Z&X-Amz-Expires=604800&X-Amz-Signature=808d05c1b17301283604b06ffa7cd12dc5015d8b9ddd49ef4320bb62043df0c2&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
    "published": "2026-07-27",
    "first_seen": "2026-11-03T01:03:48+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
-   "url_expires": "2026-12-21T04:12:24+00:00"
+   "url_expires": "2026-12-26T05:38:44+00:00"
   },
   {
    "id": "8b8bf2147cc50a7e",
