@@ -1,19 +1,51 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T17:46:00+05:30",
+ "updated_at": "2026-12-21T20:40:29+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-19T17:46:00+05:30",
-   "count": 25
+   "checked_at": "2026-12-21T20:40:29+05:30",
+   "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-19T17:46:00+05:30",
+   "checked_at": "2026-12-21T20:40:29+05:30",
    "count": 10
   }
  },
  "items": [
+  {
+   "id": "0338fccb6ec307bd",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "The PwD portal for NEET PG Counselling for Round 3-2026 has been further extended till 06:00 PM on 24.12.2026 for the Primary Assessment Board (Disability Centres) and Appellate Board",
+   "url": "https://mcc.nic.in/the-pwd-portal-for-neet-pg-counselling-for-round-3-2026-has-been-further-extended-till-0600-pm-on-24-12-2026-for-the-primary-assessment-board-disability-centres-and-appellate-board/",
+   "published": "2026-12-21",
+   "first_seen": "2026-12-21T20:40:29+05:30"
+  },
+  {
+   "id": "21c2208b4ddac38b",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 1",
+   "title": "The Resignation for Round 1 and Round 2 of PG Counselling 2026 is available upto 02:00 PM of 23.12.2026.",
+   "url": "https://mcc.nic.in/the-resignation-for-round-1-and-round-2-of-pg-counselling-2026-is-available-upto-0200-pm-of-23-12-2026/",
+   "published": "2026-12-21",
+   "first_seen": "2026-12-21T20:40:29+05:30"
+  },
+  {
+   "id": "278bffe26da8af75",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "Notice for Re-Opening of Resignation dated 21.12.2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/2026122168850148.pdf",
+   "published": "2026-12-21",
+   "first_seen": "2026-12-21T20:40:29+05:30"
+  },
   {
    "id": "c3f618f0aefc0041",
    "exam": "inicet",
@@ -724,36 +756,6 @@
    "title": "NRI LIST OF ELIGIBLE CANDIDATES FOR PG ROUND -1 (2026-27) dated 21.10.2026",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261021538234864.pdf",
    "published": "2026-10-21",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "32f9e13eeadf66b6",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "seat_matrix",
-   "title": "FINAL CENTRAL INTERNAL QUOTA SEATS MATRIX PG COUNSELLING 2026 (MD MS)",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151906520168.pdf",
-   "published": "2026-10-15",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "91ab9bc1691b4480",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "seat_matrix",
-   "title": "FINAL SEATS MATRIX DNB PG COUNSELLING 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151482599908.pdf",
-   "published": "2026-10-15",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "8ea8a027e1c8a01a",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "seat_matrix",
-   "title": "FINAL DEEMED SEATS MATRIX PG COUNSELLING 2026 (MD MS)",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261015907178910.pdf",
-   "published": "2026-10-15",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
