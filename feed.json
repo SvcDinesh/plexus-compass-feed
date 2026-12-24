@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T12:55:29+05:30",
+ "updated_at": "2026-12-24T21:11:36+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-24T12:55:29+05:30",
+   "checked_at": "2026-12-24T21:11:36+05:30",
    "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-24T12:55:29+05:30",
-   "count": 9
+   "checked_at": "2026-12-24T21:11:36+05:30",
+   "count": 0
   }
  },
  "items": [
+  {
+   "id": "1750d6c8747455d7",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "Notice for Resignation dated 24.12.2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612241553575771.pdf",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-24T21:11:36+05:30"
+  },
   {
    "id": "0338fccb6ec307bd",
    "exam": "neetpg",
@@ -745,17 +755,6 @@
    "title": "Final Allotment Result for PG Counselling Round 1 dated 24.10.2026",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610241746468472.pdf",
    "published": "2026-10-24",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "a206ec12084e4e7f",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "round": "Round 1",
-   "title": "NRI LIST OF ELIGIBLE CANDIDATES FOR PG ROUND -1 (2026-27) dated 21.10.2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261021538234864.pdf",
-   "published": "2026-10-21",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
