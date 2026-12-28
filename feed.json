@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T21:11:36+05:30",
+ "updated_at": "2026-12-28T23:15:09+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-24T21:11:36+05:30",
+   "checked_at": "2026-12-28T23:15:09+05:30",
    "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-24T21:11:36+05:30",
+   "checked_at": "2026-12-28T23:15:09+05:30",
    "count": 0
   }
  },
  "items": [
+  {
+   "id": "1ffa154dc2f71e1f",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "On the requests of candidates, the resignation portal has been extended till 05:00 PM today, i.e., 28.12.2026.",
+   "url": "https://mcc.nic.in/on-the-requests-of-candidates-the-resignation-portal-has-been-extended-till-0500-pm-today-i-e-28-12-2026/",
+   "published": "2026-12-28",
+   "first_seen": "2026-12-28T23:15:09+05:30"
+  },
   {
    "id": "1750d6c8747455d7",
    "exam": "neetpg",
@@ -744,17 +754,6 @@
    "title": "PG All India Quota schedule 2026",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261029180954707.pdf",
    "published": "2026-10-29",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "c975f28a3f78af37",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "result",
-   "round": "Round 1",
-   "title": "Final Allotment Result for PG Counselling Round 1 dated 24.10.2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610241746468472.pdf",
-   "published": "2026-10-24",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
