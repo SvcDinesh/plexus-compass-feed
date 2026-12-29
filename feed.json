@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T23:15:09+05:30",
+ "updated_at": "2026-12-29T23:28:10+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-28T23:15:09+05:30",
-   "count": 26
+   "checked_at": "2026-12-29T23:28:10+05:30",
+   "count": 25
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-28T23:15:09+05:30",
+   "checked_at": "2026-12-29T23:28:10+05:30",
    "count": 0
   }
  },
  "items": [
+  {
+   "id": "21552009dc47f173",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "title": "On the requests received from candidates, the resignation portal has been extended till 10:00 AM on 31.12.2026.",
+   "url": "https://mcc.nic.in/on-the-requests-received-from-candidates-the-resignation-portal-has-been-extended-till-1000-am-on-31-12-2026/",
+   "published": "2026-12-29",
+   "first_seen": "2026-12-29T23:28:10+05:30"
+  },
   {
    "id": "1ffa154dc2f71e1f",
    "exam": "neetpg",
@@ -744,16 +754,6 @@
    "title": "New Registration for NEET PG Counselling 2026",
    "url": "https://mcc.admissions.nic.in/Applicant/Root/Home.aspx?enc=b3y6S6rqn323+Rrps4aJmWq6uDzwcVyR2D994Iqx3miWKIwOHdAUl7I6zs1LI/bNq85fKhJWyvHvAMhgNvbzOg==",
    "published": "2026-11-03",
-   "first_seen": "2026-11-03T01:03:48+05:30"
-  },
-  {
-   "id": "73a18c26117abb19",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "schedule",
-   "title": "PG All India Quota schedule 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261029180954707.pdf",
-   "published": "2026-10-29",
    "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
