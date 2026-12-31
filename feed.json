@@ -1,19 +1,30 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T05:04:17+05:30",
+ "updated_at": "2026-12-31T16:18:35+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-30T05:04:17+05:30",
-   "count": 25
+   "checked_at": "2026-12-31T16:18:35+05:30",
+   "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-30T05:04:17+05:30",
+   "checked_at": "2026-12-31T16:18:35+05:30",
    "count": 9
   }
  },
  "items": [
+  {
+   "id": "f4c696e230d7a633",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "result",
+   "round": "Round 3",
+   "title": "MCC is awaiting for revised result from NBEMS for Round 3 of PG Counselling 2026.",
+   "url": "https://mcc.nic.in/mcc-is-awaiting-for-revised-result-from-nbems-for-round-3-of-pg-counselling-2026/",
+   "published": "2026-12-31",
+   "first_seen": "2026-12-31T16:18:35+05:30"
+  },
   {
    "id": "21552009dc47f173",
    "exam": "neetpg",
@@ -745,16 +756,6 @@
    "first_seen": "2026-11-07T12:18:26+05:30",
    "page": "https://www.aiimsexams.ac.in/landingpage/notice",
    "url_expires": "2026-11-19T11:00:25+00:00"
-  },
-  {
-   "id": "a314ea98e98c080c",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "schedule",
-   "title": "New Registration for NEET PG Counselling 2026",
-   "url": "https://mcc.admissions.nic.in/Applicant/Root/Home.aspx?enc=b3y6S6rqn323+Rrps4aJmWq6uDzwcVyR2D994Iqx3miWKIwOHdAUl7I6zs1LI/bNq85fKhJWyvHvAMhgNvbzOg==",
-   "published": "2026-11-03",
-   "first_seen": "2026-11-03T01:03:48+05:30"
   },
   {
    "id": "87be3fb026110492",
