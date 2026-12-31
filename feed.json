@@ -1,19 +1,29 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T16:18:35+05:30",
+ "updated_at": "2027-01-01T00:13:24+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2026-12-31T16:18:35+05:30",
+   "checked_at": "2027-01-01T00:13:24+05:30",
    "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2026-12-31T16:18:35+05:30",
+   "checked_at": "2027-01-01T00:13:24+05:30",
    "count": 9
   }
  },
  "items": [
+  {
+   "id": "a314ea98e98c080c",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "title": "New Registration for NEET PG Counselling 2026",
+   "url": "https://mcc.admissions.nic.in/Applicant/Root/Home.aspx?enc=b3y6S6rqn323+Rrps4aJmWq6uDzwcVyR2D994Iqx3miWKIwOHdAUl7I6zs1LI/bNq85fKhJWyvHvAMhgNvbzOg==",
+   "published": "2027-01-01",
+   "first_seen": "2027-01-01T00:13:24+05:30"
+  },
   {
    "id": "f4c696e230d7a633",
    "exam": "neetpg",
@@ -733,17 +743,6 @@
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/2026111073855246.pdf",
    "published": "2026-11-10",
    "first_seen": "2026-11-10T23:18:21+05:30"
-  },
-  {
-   "id": "333af56e2ec76783",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "schedule",
-   "round": "Round 2",
-   "title": "Schedule for Round-2 dated 07.11.2026.",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261107776874972.pdf",
-   "published": "2026-11-07",
-   "first_seen": "2026-11-07T19:30:09+05:30"
   },
   {
    "id": "55ccf00f1504de7a",
