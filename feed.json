@@ -1,19 +1,63 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T22:12:30+05:30",
+ "updated_at": "2027-01-02T16:57:00+05:30",
  "sources": {
   "mcc": {
    "ok": true,
-   "checked_at": "2027-01-01T22:12:30+05:30",
-   "count": 25
+   "checked_at": "2027-01-02T16:57:00+05:30",
+   "count": 26
   },
   "aiims": {
    "ok": true,
-   "checked_at": "2027-01-01T22:12:30+05:30",
+   "checked_at": "2027-01-02T16:57:00+05:30",
    "count": 0
   }
  },
  "items": [
+  {
+   "id": "739c2de684a61464",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "Round 3 PG Counselling 2026: Choice Filling is now available.",
+   "url": "https://mcc.nic.in/round-3-pg-counselling-2026-choice-filling-is-now-available/",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02T16:57:00+05:30"
+  },
+  {
+   "id": "f71f242b3cff37ed",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "VIRTUAL VACANCY ROUND 3 (MD/ MS /DNB) – PG COUNSELLING 2026 dated 02.01.2027.pdf",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/20270102644493794.pdf",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02T16:57:00+05:30"
+  },
+  {
+   "id": "f4cc59af7a25b760",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "notice",
+   "round": "Round 3",
+   "title": "CLEAR VACANCY ROUND 3 (MD/ MS/ DNB) – PG COUNSELLING 2026 dated 02.01.2027.pdf",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/202701021204302945.pdf",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02T16:57:00+05:30"
+  },
+  {
+   "id": "be2ca0dcad8c7471",
+   "exam": "neetpg",
+   "source": "mcc",
+   "category": "schedule",
+   "round": "Round 3",
+   "title": "AIQ & Sate Schedule for Round 3, PG Counselling 2026 dated 02.01.2027",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/202701022107088145.pdf",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02T16:57:00+05:30"
+  },
   {
    "id": "6c055481a8233979",
    "exam": "neetpg",
@@ -698,50 +742,6 @@
    "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/2026111214351176.pdf",
    "published": "2026-11-12",
    "first_seen": "2026-11-12T16:32:44+05:30"
-  },
-  {
-   "id": "30e1d556ecdba025",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "round": "Round 2",
-   "title": "CLEAR VACANCY ROUND 2 (MD/MS/DNB) – PG COUNSELLING 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261111393380887.pdf",
-   "published": "2026-11-11",
-   "first_seen": "2026-11-12T03:26:31+05:30"
-  },
-  {
-   "id": "44b4a2b50946adc9",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "round": "Round 2",
-   "title": "NEWLY ADDED SEATS ROUND 2 (MD/MS/DNB) – PG COUNSELLING 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611111088701627.pdf",
-   "published": "2026-11-11",
-   "first_seen": "2026-11-12T03:26:31+05:30"
-  },
-  {
-   "id": "25de0923bd60c5a5",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "round": "Round 2",
-   "title": "VIRTUAL VACANCY ROUND 2 (MD/MS/DNB) – PG COUNSELLING 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611111350590462.pdf",
-   "published": "2026-11-11",
-   "first_seen": "2026-11-12T03:26:31+05:30"
-  },
-  {
-   "id": "d509c53656b7dbad",
-   "exam": "neetpg",
-   "source": "mcc",
-   "category": "notice",
-   "round": "Round 2",
-   "title": "NOTICE FOR ADDITION AND REMOVAL OF SEATS FROM ROUND 2 PG 2026 11.11.2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611111206941992.pdf",
-   "published": "2026-11-11",
-   "first_seen": "2026-11-12T03:26:31+05:30"
   },
   {
    "id": "55ccf00f1504de7a",
